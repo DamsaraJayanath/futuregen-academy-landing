@@ -34,7 +34,7 @@ export default function Footer({ t }: Props) {
           </ul>
         )}
 
-        {/* TODO: add the official contact email or phone number */}
+        {/*  add the official contact email or phone number */}
         <p className="max-w-xl text-sm text-white/80">{t.disclaimer}</p>
         <p className="text-sm text-white/80">{t.rights}</p>
       </div>

@@ -5,7 +5,6 @@ type Props = {
   t: Content["inside"];
 };
 
-// Same order as t.resources: videos, materials, papers, marking schemes
 const icons = [PlayCircle, Library, FileText, ClipboardCheck];
 
 export default function ProductInside({ t }: Props) {

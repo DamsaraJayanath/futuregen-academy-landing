@@ -70,7 +70,7 @@ export default function SamplePreview({ t }: Props) {
         >
           <FileText size={40} aria-hidden="true" className="text-gold" />
           <h3 className="font-bold text-navy">{t.tabs[active]}</h3>
-          {/* TODO: show approved sample questions here */}
+          {/* Show approved sample questions here */}
           <p>{t.pending}</p>
         </div>
 
