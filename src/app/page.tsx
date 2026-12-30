@@ -24,9 +24,9 @@ export default function Home() {
 
   return (
     <>
-      <Navbar t={t.nav} onToggleLang={() => setLang(lang === "si" ? "en" : "si")} />
+      <Navbar t={t.nav} onToggleLang={() => setLang((current) => (current === "si" ? "en" : "si"))} />
       <main>
-        <Hero t={t.hero} />
+        <Hero lang={lang} />
         <ProblemSolution t={t.problem} />
         <ProductInside t={t.inside} />
         <HowItWorks t={t.how} />
