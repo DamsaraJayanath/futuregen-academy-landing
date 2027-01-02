@@ -60,7 +60,7 @@ export default function Navbar({ t, onToggleLang }: Props) {
 
           {/* Desktop registration button */}
           <a
-            href="#register"
+            href="/register"
             className="hidden rounded-full bg-gold px-4 py-2 text-sm font-bold text-navy transition-colors hover:bg-yellow-300 lg:block"
           >
             {t.cta}
@@ -119,7 +119,7 @@ export default function Navbar({ t, onToggleLang }: Props) {
           {/* Mobile registration button */}
           <div className="mx-auto mt-3 max-w-6xl">
             <a
-              href="#register"
+              href="/register"
               onClick={closeMenu}
               className="block w-full rounded-lg bg-gold px-4 py-3 text-center text-sm font-bold text-navy transition-colors hover:bg-yellow-300"
             >

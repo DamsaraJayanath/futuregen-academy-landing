@@ -29,7 +29,7 @@ export default function Hero({ lang = "si" }: { lang?: Lang }) {
           </p>
 
           <div className="mt-7 flex flex-col gap-4 sm:flex-row">
-            <a href="#register" className={`${button} bg-[#F5B418] hover:bg-[#E5A50C]`}>
+            <a href="/register" className={`${button} bg-[#F5B418] hover:bg-[#E5A50C]`}>
               {t.primary}
               <ArrowRight aria-hidden className="size-5" />
             </a>
